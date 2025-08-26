@@ -36,10 +36,5 @@ Throughout the development, I experimented with different approaches and feature
 - As this is my first Katalon project, expect some areas to be less organized.
 - Contributions, suggestions, or feedback are welcome!
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
 
 **Happy Testing!**
