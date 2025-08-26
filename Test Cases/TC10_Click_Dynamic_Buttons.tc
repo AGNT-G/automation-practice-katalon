@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC10_Click_Dynamic_Buttons</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e7cb7250-9ae2-4bc7-8523-d010c05b5d5e</testCaseGuid>
+</TestCaseEntity>

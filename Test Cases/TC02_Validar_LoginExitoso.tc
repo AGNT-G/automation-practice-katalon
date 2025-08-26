@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02_Validar_LoginExitoso</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>101d4c8b-3b46-4bc0-b8a1-282682d94861</testCaseGuid>
+</TestCaseEntity>
